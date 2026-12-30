@@ -1,3 +1,5 @@
+> This project is no longer maintained. I’m keeping it around for reference and for anyone still using it. Thanks to everyone who contributed over the years! ❤️
+
 ## Description:
 Easy to use UIView subclass to quickly add a cool animated carrousel of pictures to your app.
 
